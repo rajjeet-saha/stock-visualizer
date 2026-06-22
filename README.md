@@ -51,8 +51,8 @@ cd frontend
 npm install
 npm start
 ```
+🌐 **Live Demo:**   https://stock-visualizer-phi.vercel.app 
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## API Endpoints
 
