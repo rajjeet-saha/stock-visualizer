@@ -3,7 +3,7 @@ import axios from 'axios';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import './App.css';
 
-const API = 'http://127.0.0.1:5001';
+const API = 'https://stock-visualizer-api-9zn2.onrender.com';
 const PERIODS = [
   { label: '1W', value: '5d' },
   { label: '1M', value: '1mo' },
